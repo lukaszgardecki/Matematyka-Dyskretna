@@ -1,0 +1,42 @@
+# hash - to będzie symbol komentarza bez znaczenia dla struktury
+# danych.
+# Taki znak może wystąpić gdziekolwiek w pliku, ale tylko na
+# początku danego wiersza.
+#
+# Title określa nazwę grafu
+#
+TITLE=Przykładowy graf nieskierowany
+#
+# Graphtype może być równy DIRECTED albo UNDIRECTED, odpowiednio
+# skierowany albo nieskierowany. Jeśli graf jest skierowany to
+# kierunkowość krawędzie należy rozumieć od X do Y; poniżej
+# w zapisie <1,2> to oznacza krawędź od wierzchołka 1 do
+# wierzchołka 2.
+#
+GRAPHTYPE=UNDIRECTED
+# Poniżej pojedyncza liczba wskazująca na liczbą wierzchołków grafu
+4
+# poniżej seria danych dot. nazw lub identyfikatorów wierzchołków
+1
+2
+3
+4
+# poniżej deklaracja nazw/etykiet krawędzi
+1
+2
+3
+4
+5
+# poniżej seria definicji krawędzi wcześniej jedynie
+# zadeklarowanych; oczywiście dane są uporządkowane tzn., że
+# krawędź 1 łączy ze sobą wierzchołki 1 i 2, i dalej dla przykładu
+# krawędź 2 łączy ze sobą wierzchołki 1 i 3 itd.
+<1,2>
+<1,3>
+<2,3>
+<2,4>
+<3,4>
+#<4,5>
+# Poniżej być może nadmiarowo, ale dla weryfikacji poprawności
+# danych może się przydać znacznik (marker) END
+END
